@@ -1,1 +1,1 @@
-# JobAutoCopilot
+# JobsAutoCopilot
